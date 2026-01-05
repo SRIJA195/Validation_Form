@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Account Registration</h2>
+    <!-- Username -->
+    <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter your Username">
+        <div class="error-message" id="username-error">Username must be 3-20 characters and contains only letters,numbers,underscores</div>
+        <div class="success-message" id="username-success">Username is valid!</div>
+    </div>
+    <!-- Email -->
+    <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your Email">
+        <div class="error-message" id="email-error">Please enter a valid email address</div>
+        <div class="success-message" id="email-success">Email is valid!</div>
+    </div>
+    <!-- Phone Number -->
+    <div class="form-group">
+        <label for="phone number">Phone Number</label>
+        <input type="tel" id="phone-number" placeholder="Enter your phone number">
+        <div class="error-message" id="phno-error">Please enter a valid Phone Number</div>
+        <div class="success-message" id="phno-success">Phone Number is valid!</div>
+    </div>
+    <!-- Password Requirements -->
+     <div class="password-rules">
+        <strong>Password Requirements</strong>
+        <ul class="password-requirements">
+        <li id="length">At least 8 characters</li>
+        <li id="uppercase">One uppercase letter</li>
+        <li id="lowercase">One lowercase letter</li>
+        <li id="num">One number</li>
+        <li id="special">One special character(!@#$%^&*)</li>
+        </ul>
+     </div>
+     <!-- Password -->
+    <div class="form-group">
+        <label for="password">Password</label>
+        <input type="text" id="password" placeholder="Create a password">
+        <div class="error-message" id="password-error">Password does not meet requirements</div>
+        <div class="success-message" id="password-success">Password is strong!</div>
+    </div> 
+    <!-- Confirm Password -->
+    <div class="form-group">
+        <label for="confirm-password">Create Password</label>
+        <input type="text" id="confirm-password" placeholder="Confirm your password">
+        <div class="error-message" id="conpass-error">Passwords do not match</div>
+        <div class="success-message" id="conpass-success">Passwords match!</div>
+    </div>
+    <!-- Show Passwords -->
+    <div class=" checkbox-group">
+        <input type="checkbox" id="show-passwords">
+        <label for="show-passwords">Show Passwords</label>
+    </div>
+    <button class="btn">Create Account</button>
+    <footer class="form-footer">Already have an account?<a href="#">Sign In</a></footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
